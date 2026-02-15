@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ClinicDesctop.Data/ClinicDesctop.Data.csproj" Id="ae31f76f-b590-4566-8429-ee40700b80d4" />
+  <Project Path="ClinicDesctop/ClinicDesctop.csproj" Id="ade975c8-29c6-4000-b61f-d7a7ad04ee8c" />
+  <Project Path="ClinicServise/ClinicServise.csproj" />
+</Solution>
